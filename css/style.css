@@ -1,0 +1,488 @@
+
+
+/*============-----  universal styles start -----------======== */
+
+*{
+	padding:0;
+	border: 0;
+	margin: 0;
+	-webkit-box-sizing: border-box;
+	        box-sizing: border-box;
+	}
+body{
+	font-family: 'Poppins', sans-serif;
+	font-size: 12px;
+	}
+.container{
+	width: 98%;
+	margin: 0 auto;
+ }
+
+
+ /*============-----  nav bar style start -----------======== */
+
+.inner_dash{
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	padding-top: 10px;
+}
+.navbar{
+	-webkit-box-flex: 1;
+	    -ms-flex: 0 0 15%;
+	        flex: 0 0 15%;
+    border: 1px solid #eee;
+    background: #fff;
+    border-radius: 6px;
+    -webkit-box-shadow: 0 2px 6px 0 rgb(0 0 0 / 10%);
+            box-shadow: 0 2px 6px 0 rgb(0 0 0 / 10%);
+	height: calc(100vh - 13px);
+}
+.customer_overview{
+	-webkit-box-flex: 1;
+	    -ms-flex: 1 1 85%;
+	        flex: 1 1 85%;
+    border: 1px solid #eee;
+    background: #fff;
+    border-radius: 6px;
+    -webkit-box-shadow: 0 2px 6px 0 rgb(0 0 0 / 10%);
+            box-shadow: 0 2px 6px 0 rgb(0 0 0 / 10%);
+	margin-left: 3px;
+}
+.nav_columns{
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    height: 100%;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+}
+.navbar ul{
+	list-style: none;
+}
+.navbar ul li a{
+	display: block;
+	color: #000;
+	text-decoration: none;
+	text-transform: capitalize;
+	padding: 10px 15px;
+	font-weight: 500;
+	position: relative;
+}
+.navbar ul li a i{
+	font-size: 15px;
+    color: grey;
+}
+.navbar ul li a span:first-child{
+	margin-right: 8px;
+}
+.navbar ul li img{
+	max-width: 50%;
+    -o-object-fit: contain;
+       object-fit: contain;
+    margin: 10px 0;
+    vertical-align: middle;
+}
+.navbar ul li a:hover, .navbar ul li a.active , .navbar ul li a:hover i{
+	color: #4e4eeb;
+    background: #e6f0f3;
+}
+.navbar ul li a small{
+	background: #eee;
+    border-radius: 50%;
+    position: absolute;
+    right: 5px;
+    top: 6px;
+    width: 25px;
+    height: 25px;
+    text-align: center;
+    line-height: 25px;
+}
+.navbar ul li a:hover small, .navbar ul li a.active small{
+	border: 1px solid;
+}
+
+
+/*============-----  customer overview style start -----------======== */
+
+
+.customer_overview{
+	padding: 10px 15px;
+}
+.customer{
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: justify;
+	    -ms-flex-pack: justify;
+	        justify-content: space-between;
+}
+.customer p{
+	font-size: 18px;
+	text-transform: capitalize;
+	color: #000;
+	font-weight: 500;
+}
+.customer div button:first-child{
+	background-color: #fff;
+	padding: 10px 15px;
+    border-radius: 8px;
+	text-transform: capitalize;
+	border: 1px solid #eee;
+	-webkit-box-shadow: 0 2px 6px 0 rgb(0 0 0 / 10%);
+	        box-shadow: 0 2px 6px 0 rgb(0 0 0 / 10%);
+	margin-right: 8px;
+	font-size: 12px;
+}
+.customer div button:last-child{
+	background: #4e4eeb;
+    color: #fff;
+    text-transform: capitalize;
+	padding: 10px 15px;
+    border-radius: 8px;
+	font-size: 12px;
+}
+.customer div button i{
+	color: grey;
+	margin-right: 7px;
+    font-size: 13px;
+}
+.customer div button:last-child i{
+	color: #fff;
+}
+
+.overview ul {
+	list-style: none;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-column-gap: 40px;
+       -moz-column-gap: 40px;
+            column-gap: 40px;
+    border-bottom: 1px solid #cccccc59;
+	position: relative;
+}
+.overview ul li a{
+	display: block;
+	color: #000;
+	text-transform: capitalize;
+	text-decoration: none;
+	font-weight: 500;
+	padding: 15px 0;
+	-webkit-transition: 0.1s all;
+	-o-transition: 0.1s all;
+	transition: 0.1s all;
+}
+.overview ul li a:hover, .overview ul li a.active{
+	color: #4e4eeb;
+	border-bottom: 2px solid #4e4eeb;
+	-webkit-transition: 0.1s all;
+	-o-transition: 0.1s all;
+	transition: 0.1s all;
+}
+.overview ul li .total{
+	position: absolute;
+    width: calc(100vw - 19vw);
+    margin-top: 40px;
+	width: calc(100vw - 260px);
+	width: 100%;
+	left: 0;
+	display: none;
+}
+.overview ul li a.active + .total{
+	display: block;
+}
+.total .in_total_customer{
+    border: 1px solid #eee;
+    padding: 10px;
+    width: 26%;
+    border-radius: 8px;
+}
+.total .total_customer, .alltime{
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: justify;
+	    -ms-flex-pack: justify;
+	        justify-content: space-between;
+	margin-bottom: 30px;
+}
+.total .in_total_customer div{
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: justify;
+	    -ms-flex-pack: justify;
+	        justify-content: space-between;
+	-webkit-box-align: center;
+	    -ms-flex-align: center;
+	        align-items: center;
+    margin-bottom: 10px;
+}
+.total .in_total_customer div p{
+	color: grey;
+	text-transform: capitalize;
+	font-weight: 500;
+}
+.total .in_total_customer div i{
+	color: grey;
+	font-size: 13px;
+	margin-right: 5px;
+}
+.total .in_total_customer div span:first-child{
+	color: #000;
+	font-weight: 500;
+	font-size: 18px;
+} 
+.total .in_total_customer div span:last-child{
+	color: green;
+    background: #ebf7eb;
+    font-weight: 500;
+    padding: 5px;
+    border-radius: 6px;
+}
+.total .in_total_customer div span:last-child i{
+	color: green;
+}
+.total .in_total_customer div .member img, .member img{
+	width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    -o-object-fit: contain;
+       object-fit: contain;
+    margin-left: -8px;
+}
+.inner_all{
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    width: 30%;
+}
+.in_alltime{
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    padding: 5px 10px;
+    width: 30%;
+    background: #c1e2ff80;
+    border-radius: 8px;
+    text-transform: capitalize;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+	color: #4e4eeb;
+}
+.in_alltime.more_filter{
+	background-color: #fff;
+    color: #000;
+    border: 1px solid #eee;
+	-webkit-box-shadow: 0 2px 6px 0 rgb(0 0 0 / 10%);
+	        box-shadow: 0 2px 6px 0 rgb(0 0 0 / 10%);
+}
+.search input{
+	background: #fff;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    -webkit-box-shadow: 0 2px 6px 0 rgb(0 0 0 / 10%);
+            box-shadow: 0 2px 6px 0 rgb(0 0 0 / 10%);
+    position: relative;
+	padding: 5px;
+}
+
+
+/*============-----  company details style start -----------======== */
+
+
+.company_details{
+	border: 1px solid #eee;
+    border-radius: 6px;
+}
+.company{
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+    padding: 10px;
+    background: azure;
+}
+.company.detail{
+	background-color: #fff;
+}
+.company .comapnyhead{
+	width: 20%;
+}
+.catlog{
+	width: 10%;
+}
+.status{
+	width: 25%;
+}
+.about{
+	width: 15%;
+}
+.licence{
+	width: 30%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+}
+.licence i{
+	font-size: 14px;
+	margin-right: 15px;
+}
+.comapnyhead{
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-column-gap: 10px;
+       -moz-column-gap: 10px;
+            column-gap: 10px;
+}
+.comapnyhead i{
+	color: grey;
+}
+.company_details p{
+	color: grey;
+	font-weight: 500;
+	text-transform: capitalize;
+}
+.catalog{
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: justify;
+	    -ms-flex-pack: justify;
+	        justify-content: space-between;
+}
+.catalog img{
+    width: 35px;
+    height: 35px;
+    -o-object-fit: contain;
+       object-fit: contain;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.detail p{
+	color: #000;
+}
+.detail span{
+	color: gray;
+}
+.progressbar{
+    border: 1px solid #eee;
+    border-radius: 20px;
+    width: 70%;
+    height: 12px;
+	background: #eee;
+}
+.progress{
+	background: #4e4eeb;
+    width: 50%;
+    border-radius: 20px;
+    height: 10px;
+}
+.member.about img:first-child{
+	margin-left: 0;
+}
+.detail .catlog p{
+	color: green;
+    background: #ebf7eb;
+    font-weight: 500;
+    padding: 3px;
+    border-radius: 6px;
+    font-size: 10px;
+	display: inline-block;
+}
+.detail.churned .catlog p{
+	background: #eee;
+	color: #000;
+}
+.member.about span{
+	background: #eee;
+    border-radius: 50%;
+    padding: 5px;
+    width: 25px;
+    height: 25px;
+    display: inline-block;
+    color: #4e4eeb;
+    margin-left: -8px;
+}
+.company_details .previous{
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: justify;
+	    -ms-flex-pack: justify;
+	        justify-content: space-between;
+	-webkit-box-align: center;
+	    -ms-flex-align: center;
+	        align-items: center;
+	padding: 5px 10px;
+	border-top: 1px solid #eee;
+}
+.company_details .previous a{
+	color: grey;
+	font-weight: 500;
+	padding: 0;
+}
+.company_details .previous a:first-child, .company_details .previous a:last-child{
+	border: 1px solid #eee;
+	border-radius: 6px;
+    -webkit-box-shadow: 0 2px 6px 0 rgb(0 0 0 / 10%);
+            box-shadow: 0 2px 6px 0 rgb(0 0 0 / 10%);
+	padding: 5px 10px;
+}
+.company_details .previous a::before{
+	content: unset;
+}
+.overlay{
+	height: calc(100vh - 424px);
+    overflow-y: auto;
+}
+
+
+
+/*============-----  scroll bar style start -----------======== */
+
+
+::-webkit-scrollbar {
+	width: 5px;
+	height: 5px;
+	scrollbar-width: thin;
+	scrollbar-color: #4e4eeb grey;
+  }
+  
+::-webkit-scrollbar-track {
+-webkit-box-shadow: inset 0 0 5px grey;
+box-shadow: inset 0 0 5px grey;
+border-radius: 5px;
+-webkit-border-radius: 5px;
+-moz-border-radius: 5px;
+-ms-border-radius: 5px;
+-o-border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+background: #4e4eeb;
+border-radius: 5px;
+-webkit-border-radius: 5px;
+-moz-border-radius: 5px;
+-ms-border-radius: 5px;
+-o-border-radius: 5px;
+}
